@@ -1,0 +1,22 @@
+CAPI=2:
+# Copyright lowRISC and contributors (COSMIC project).
+# Licensed under the Apache License, Version 2.0, see LICENSE for details.
+# SPDX-License-Identifier: Apache-2.0
+
+name: "lowrisc:mocha:rollback_counter_interface"
+description: "IP block for exposing a software readable rollback counter from a Mocha top port."
+
+filesets:
+  files_rtl:
+    depend:
+      - lowrisc:mocha:rollback_counter_interface_pkg
+      - lowrisc:prim:assert
+      - pulp-platform.org::axi
+    files:
+      - rtl/rollback_counter_interface.sv
+    file_type: systemVerilogSource
+
+targets:
+  default:
+    filesets:
+      - files_rtl

@@ -10,6 +10,7 @@
 `include "ip/i2c.rdl"
 `include "ip/key_interface.rdl"
 `include "ip/plic.rdl"
+`include "ip/rollback_counter_interface.rdl"
 `include "ip/rom_ctrl.rdl"
 `include "ip/rstmgr.rdl"
 `include "ip/rv_timer.rdl"
@@ -37,7 +38,7 @@ addrmap top_mocha {
 
   key_interface KEY_INTERFACE[1] @ 0x2003_0000 += 0x10000;
 
-  reserved ROLLBACK_COUNTER_INTERFACE @ 0x2004_0000;
+  rollback_counter_interface ROLLBACK_COUNTER_INTERFACE[1] @ 0x2004_0000 += 0x10000;
 
   ethernet ETHERNET[1] @ 0x3000_0000 += 0x10000;
 

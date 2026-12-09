@@ -1,0 +1,22 @@
+/* Copyright lowRISC and contributors (COSMIC project).
+ * Licensed under the Apache License, Version 2.0; see LICENSE for details.
+ * SPDX-License-Identifier: Apache-2.0 */
+
+`include "udp.rdl"
+
+addrmap rollback_counter_interface {
+    external mem {
+        desc = "80-bit rollback counter memory. The value reflects the rollback counter value provided to the Mocha top.";
+        memwidth = 0x40;
+        mementries = 0x2;
+        sw = ro;
+    } ROLLBACK_COUNTER @ 0x0;
+
+    reg {
+        desc = "Placeholder register that should not be used. Without this register, rdlgenerator does not generate a HAL header file.";
+        field {
+            sw = r;
+            hw = na;
+        } PLACEHOLDER[0:0];
+    } PLACEHOLDER;
+};

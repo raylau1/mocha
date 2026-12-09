@@ -26,6 +26,7 @@ filesets:
       - lowrisc:mocha:axi_to_tlul
       - lowrisc:mocha:key_interface
       - lowrisc:mocha:riscv_debug_module
+      - lowrisc:mocha:rollback_counter_interface
       - lowrisc:prim:assert
       - lowrisc:prim:onehot
       - lowrisc:tlul:adapter_reg

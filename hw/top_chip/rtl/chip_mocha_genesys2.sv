@@ -340,7 +340,10 @@ module chip_mocha_genesys2 #(
     .debug_en_i (1'b1),
 
     // Exposed encryption key
-    .key_o ( )
+    .key_o ( ),
+
+    // Rollback counter value
+    .rollback_counter_i ('1)
   );
 
   // GPIO tri-state output drivers

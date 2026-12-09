@@ -129,7 +129,9 @@ module top_chip_verilator (
 
     .debug_en_i (1'b1),
 
-    .key_o ( )
+    .key_o ( ),
+
+    .rollback_counter_i ('1)
   );
 
   // No support for dual or quad SPI in loopback mode right now.

@@ -37,6 +37,8 @@ addrmap top_mocha {
 
   key_interface KEY_INTERFACE[1] @ 0x2003_0000 += 0x10000;
 
+  reserved ROLLBACK_COUNTER_INTERFACE @ 0x2004_0000;
+
   ethernet ETHERNET[1] @ 0x3000_0000 += 0x10000;
 
   gpio GPIO[1] @ 0x4000_0000 += 0x10000;
